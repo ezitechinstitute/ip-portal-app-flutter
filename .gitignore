@@ -37,6 +37,9 @@ migrate_working_dir/
 
 # Optional (depends on project type)
 pubspec.lock
+
+.metadata
+
 # Symbolication related
 app.*.symbols
 
