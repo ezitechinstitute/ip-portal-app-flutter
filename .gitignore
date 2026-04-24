@@ -35,9 +35,6 @@ migrate_working_dir/
 .env
 .env*
 
-# Optional (depends on project type)
-pubspec.lock
-
 .metadata
 
 # Symbolication related
